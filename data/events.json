@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T20:12:11.166306",
-  "total_events": 45,
+  "last_updated": "2026-12-09T23:18:13.571856",
+  "total_events": 89,
   "events": [
     {
       "id": "a2d0a7e29c2f1573",
@@ -15,7 +15,7 @@
         "Teatro Aveirense",
         "Exposição"
       ],
-      "scraped_at": "2026-12-08T20:11:59.551653"
+      "scraped_at": "2026-12-09T23:18:01.628927"
     },
     {
       "id": "b463393072198df6",
@@ -45,7 +45,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-08T20:11:59.558307"
+      "scraped_at": "2026-12-09T23:18:01.654892"
     },
     {
       "id": "d5d7f7232b81400e",
@@ -60,37 +60,532 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-08T20:11:59.559218"
+      "scraped_at": "2026-12-09T23:18:01.656567"
     },
     {
-      "id": "9239156c1d0e1502",
-      "title": "Insetos à Lupa | Oficinas com Vida",
-      "start_date": "2026-12-09",
-      "end_date": null,
-      "location": "Aveiro",
-      "url": "https://aveiroon.cm-aveiro.pt/eventos/insetos-a-lupa-oficinas-com-vida/",
-      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/01/insetos.png.webp",
-      "source": "AveiroOn",
-      "tags": [
-        "AveiroOn",
-        "Eventos"
-      ],
-      "scraped_at": "2026-12-08T20:12:07.647670"
-    },
-    {
-      "id": "19fb39b4f7c25ff0",
-      "title": "As mais belas coisas do mundo - Joana Providência",
-      "start_date": "2026-12-09",
+      "id": "7382b50083a09bb3",
+      "title": "Quebra-Cabeças - Cláudia Nóvoa",
+      "start_date": null,
       "end_date": null,
       "location": "Teatro Aveirense",
-      "url": "https://www.teatroaveirense.pt/pt/evento/as-mais-belas/",
-      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/as-mais-belas-coisas-do-mundo-joana-providencia_img6a7dab32ea879.jpg",
+      "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas-v/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/quebra-cabecas-claudia-novoa_img6b1157ff528b7.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.633838"
+    },
+    {
+      "id": "b75503784888a152",
+      "title": "Andy Sheppard Trio - Quartas em Contratempo",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/andy-sheppard-trio/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/andy-sheppard-trio-quartas-em-contratempo_img6b1041f535115.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.635874"
+    },
+    {
+      "id": "aebe07045db1de2b",
+      "title": "Bokor - Novas Quintas",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/bokor/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/bokor-novas-quintas_img6b104657cf183.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.636664"
+    },
+    {
+      "id": "ec11df0f5d9950c2",
+      "title": "Nilton a solo - Quintas Cheias de Graça",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/nilton-a-solo/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/nilton-a-solo-quintas-cheias-de-graca_img6b1048e87aaec.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Stand Up"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.637516"
+    },
+    {
+      "id": "e62fa10e83f4de3f",
+      "title": "A Re(invenção) dos GNR - Composição Luis Figueiredo com Oniros Ensemble e Patricia Relvas",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/a-reinvencao-dos-gnr/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/a-reinvencao-dos-gnr-composicao-luis-figueiredo-com-oniros-ensemble-e-patricia-relvas_img6b112c6879bac.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.638353"
+    },
+    {
+      "id": "5a4408e9654085b5",
+      "title": "O Calor do Lar - Inês Filipe",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/o-calor-do-lar-v/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/o-calor-do-lar-ines-filipe_img6b11591d1e1bc.jpg",
       "source": "Teatro Aveirense",
       "tags": [
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-08T20:11:59.547263"
+      "scraped_at": "2026-12-09T23:18:01.639044"
+    },
+    {
+      "id": "99514097433a2fa4",
+      "title": "O Calor do Lar - Inês Filipe",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/o-calor-do-lar/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/o-calor-do-lar-ines-filipe_img6b112e0e5f823.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Teatro"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.640098"
+    },
+    {
+      "id": "d06b4d794391ef78",
+      "title": "Songs of Seeking e Fragmentos de Viagens - Sofia & Tom",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/songs-of-seeking-e-fragmentos-de-viagens/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/songs-of-seeking-e-fragmentos-de-viagens-sofia-tom_img6b11304bca8b0.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.640990"
+    },
+    {
+      "id": "88d25f52bc4d039e",
+      "title": "Música na Escola 2027 - Pedro e o Lobo \nOrquestra das Beiras",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/musica-na-escola-2027/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/musica-na-escola-2027-pedro-e-o-lobo-orquestra-das-beiras_img6b11317a30d63.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.641798"
+    },
+    {
+      "id": "7c4c731b7e64c3df",
+      "title": "Picas - Novas Quintas",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/picas/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/picas-novas-quintas_img6b1047031bc41.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.642510"
+    },
+    {
+      "id": "fe556c934453ffe0",
+      "title": "Lan Trio - Quartas em Contratempo",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/lan-trio/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/lan-trio-quartas-em-contratempo_img6b1042e648995.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.643312"
+    },
+    {
+      "id": "a1b9abb7ad7d1d4a",
+      "title": "A Dança que nos move - Henrique Amoedo",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/a-danca-que-nos-move-henrique-amoedo/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/a-danca-que-nos-move-henrique-amoedo_img6b1173ff25eed.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Conversa"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.644293"
+    },
+    {
+      "id": "34403fbb89be7eb9",
+      "title": "Ensemble S201 - Tubo de Ensaio #15",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/ensemble-s201/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/ensemble-s201-tubo-de-ensaio-15_img6b11329268e7e.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.645158"
+    },
+    {
+      "id": "aa2304cacfbd21e7",
+      "title": "Bichos - Coreografia Rui Lopes Graça\nGrupo Dançando com a Diferença/\nCiclo temático A Dança que nos move",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/bichos/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/bichos-coreografia-rui-lopes-graca-grupo-dancando-com-a-diferenca_img6b11369337d6a.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.645981"
+    },
+    {
+      "id": "432f27871e9b984e",
+      "title": "FDS Fora de Série - Quintas Cheias de Graça",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/fds-fora-de-serie/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/fds-fora-de-serie-quintas-cheias-de-graca_img6b1049da2e10d.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Stand Up"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.646835"
+    },
+    {
+      "id": "848c7cfbc17a03c9",
+      "title": "Corpos em Comum - Uma criação participativa em dança/\nCiclo temático A Dança que nos Move",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/corpos-em-comum/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/corpos-em-comum-uma-criacao-participativa-em-danca-ciclo-tematico-a-danca-que-nos-move_img6b1137e5f32b3.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.648342"
+    },
+    {
+      "id": "19906529ebb8b326",
+      "title": "Exílio - Miguel Moreira e Romeu Runa/\nCiclo temático A Dança que nos move",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/exilio/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/exilio-miguel-moreira-e-romeu-runa_img6b11390e5e8d4.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.649824"
+    },
+    {
+      "id": "766a4736e40385b9",
+      "title": "Mães Solteiras - Novas Quintas",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/maes-solteiras/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/maes-solteiras-novas-quintas_img6b10481899f42.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.650600"
+    },
+    {
+      "id": "014a0741f782cbc9",
+      "title": "João Barreto Trio - Quartas em Contratempo",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/joao-barreto-trio/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/joao-barreto-trio-quartas-em-contratempo_img6b1043fd20ef4.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.651338"
+    },
+    {
+      "id": "d81f36de0ad4fa2a",
+      "title": "Mulheres com H Grande - Quintas Cheias de Graça",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/mulheres-com-h-grande/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/mulheres-com-h-grande-quintas-cheias-de-graca_img6b104ad909731.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Stand Up"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.652094"
+    },
+    {
+      "id": "62515da279dfe8cd",
+      "title": "Dêem-me um Príncipe! - Beatriz Brás e Martim Sousa Tavares",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe-v/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/deem-me-um-principe-beatriz-bras-e-martim-sousa-tavares_img6b116e592d712.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Multidisciplinar"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.653100"
+    },
+    {
+      "id": "ee3daa8d18e03a16",
+      "title": "Dêem-me um Príncipe! - Beatriz Brás e Martim Sousa Tavares",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/deem-me-um-principe-beatriz-bras-e-martim-sousa-tavares_img6b11425ab7e79.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Multidisciplinar"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.654181"
+    },
+    {
+      "id": "7eda07fbb6136e71",
+      "title": "Férias no Teatro - Um tempo para criar, imaginar e explorar",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/ferias-no-teatro/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/ferias-no-teatro-um-tempo-para-criar-imaginar-e-explorar_img6b11553d2d038.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Multidisciplinar"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.655611"
+    },
+    {
+      "id": "2d5d54ed40a23a56",
+      "title": "Maria Carvalho Quinteto - Quartas em Contratempo",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/maria-carvalho-quinteto/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/maria-carvalho-quinteto-quartas-em-contratempo_img6b1044d9873db.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.657233"
+    },
+    {
+      "id": "ca7b3bb61e1c2d1d",
+      "title": "Entre outras coisas, a pereira e o real - Miguel Pereira e Sílvia Real\nCiclo temático A Dança que nos move",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/entre-outras-coisas-a-pereira-e-o-real/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/entre-outras-coisas-a-pereira-e-o-real-miguel-pereira-e-silvia-real-ciclo-tematico-a-danca-que-nos-move_img6b113a7199fa5.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.657962"
+    },
+    {
+      "id": "e54119129179a141",
+      "title": "Festival Termómetro",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/festival-termometro-bla/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/festival-termometro_img6b1143670f6c0.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.658749"
+    },
+    {
+      "id": "e909402e8130c198",
+      "title": "A Dança que nos move - Olga Roriz e Daniel Tércio",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/a-danca-que-nos-move-x/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/a-danca-que-nos-move-olga-roriz-e-daniel-tercio_img6b11752632442.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Conversa"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.659489"
+    },
+    {
+      "id": "b7d998010eb3ff53",
+      "title": "O mundo inteiro à espera - Companhia Olga Roriz/\nCiclo temático A Dança que nos move",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/o-mundo-inteiro-a-espera/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/o-mundo-inteiro-a-espera-companhia-olga-roriz-ciclo-tematico-a-danca-que-nos-move_img6b113c326eb36.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.660638"
+    },
+    {
+      "id": "dfda7875a7d65339",
+      "title": "Precópio - Red Cloud Teatro de Marionetas",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/precopio-x-red-cloud-teatro-de-marionetas/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/precopio-x-red-cloud-teatro-de-marionetas_img6b11713825b66.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Teatro de Marionetas"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.661578"
+    },
+    {
+      "id": "3bd207cef47fa30b",
+      "title": "Precópio - Red Cloud Teatro de Marionetas",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/precopio/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/precopio-red-cloud-teatro-de-marionetas_img6b1144d141605.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Teatro de Marionetas"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.662282"
+    },
+    {
+      "id": "6ac42b3d1a52f2f0",
+      "title": "Seja um ditador em 10 passos - Quintas Cheias de Graça",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/seja-um-ditador-em-10-passos/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/seja-um-ditador-em-10-passos-quintas-cheias-de-graca_img6b104bdcdcbe6.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Stand Up"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.663041"
+    },
+    {
+      "id": "bb258938de688e32",
+      "title": "Constituição Sonora - Três Andamentos para um País\nBanda Amizade - Banda Sinfónica de Aveiro",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/constituicao-sonora/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/constituicao-sonora-tres-andamentos-para-um-pais-banda-amizade-banda-sinfonica-de-aveiro_img6b1148de861b9.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.664038"
+    },
+    {
+      "id": "71787874cd4f88f6",
+      "title": "6ª Bienal Reencontros de Música Contemporânea - Arte no Tempo",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/6-bienal-reencontros-de-musica-contemporanea/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/6-bienal-reencontros-de-musica-contemporanea-arte-no-tempo_img6b1149d1f2d3b.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.665653"
+    },
+    {
+      "id": "d5a0aa44d84dcc8b",
+      "title": "Pas de Deux - João Garcia Neto/\nCiclo temático A Dança que nos move",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/pas-de-deux/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/pas-de-deux-joao-garcia-neto-ciclo-tematico-a-danca-que-nos-move_img6b11400a2ace9.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Instalação"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.666783"
+    },
+    {
+      "id": "caa10be8caab1ac1",
+      "title": "Repetir o suficiente até não me esquecer - Ricardo Machado/\nCiclo temático A Dança que nos move",
+      "start_date": null,
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/repetir-o-suficiente-ate-nao-me-esquecer/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/repetir-o-suficiente-ate-nao-me-esquecer-ricardo-machado-ciclo-tematico-a-danca-que-nos-move_img6b113d4bdc288.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2026-12-09T23:18:01.667486"
     },
     {
       "id": "aa5ac1faeeb40c62",
@@ -105,7 +600,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.648519"
+      "scraped_at": "2026-12-09T23:18:09.979447"
     },
     {
       "id": "43b5e19b3a700ffe",
@@ -120,7 +615,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-08T20:12:07.650399"
+      "scraped_at": "2026-12-09T23:18:09.981873"
     },
     {
       "id": "6969db6a5f143883",
@@ -135,7 +630,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-08T20:11:59.549016"
+      "scraped_at": "2026-12-09T23:18:01.626206"
     },
     {
       "id": "3080343e14a351b6",
@@ -150,7 +645,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.649370"
+      "scraped_at": "2026-12-09T23:18:09.980319"
     },
     {
       "id": "cd6bc95d3f231ce7",
@@ -165,7 +660,7 @@
         "Teatro Aveirense",
         "Conversa"
       ],
-      "scraped_at": "2026-12-08T20:11:59.548107"
+      "scraped_at": "2026-12-09T23:18:01.624296"
     },
     {
       "id": "5a6a06aa276cba10",
@@ -180,7 +675,7 @@
         "AveiroOn",
         "Literatura"
       ],
-      "scraped_at": "2026-12-08T20:12:07.651206"
+      "scraped_at": "2026-12-09T23:18:09.981135"
     },
     {
       "id": "a41a80dfcba87828",
@@ -195,7 +690,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-08T20:11:59.549932"
+      "scraped_at": "2026-12-09T23:18:01.627261"
     },
     {
       "id": "2fca1642e00a006f",
@@ -210,7 +705,7 @@
         "AveiroOn",
         "Teatro_Danca"
       ],
-      "scraped_at": "2026-12-08T20:12:07.652143"
+      "scraped_at": "2026-12-09T23:18:09.982642"
     },
     {
       "id": "c1db4a502ca5c8b6",
@@ -225,7 +720,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-08T20:12:07.652969"
+      "scraped_at": "2026-12-09T23:18:09.984345"
     },
     {
       "id": "dcb861f3e302d6a7",
@@ -240,7 +735,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-08T20:12:07.656530"
+      "scraped_at": "2026-12-09T23:18:09.985860"
     },
     {
       "id": "d8d24c9d5734d674",
@@ -255,7 +750,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-08T20:12:07.655616"
+      "scraped_at": "2026-12-09T23:18:09.985106"
     },
     {
       "id": "341385c0239fa111",
@@ -270,7 +765,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.654798"
+      "scraped_at": "2026-12-09T23:18:09.983523"
     },
     {
       "id": "1fa8e79ae8335b8d",
@@ -285,7 +780,7 @@
         "GrETUA",
         "Concertos"
       ],
-      "scraped_at": "2026-12-08T20:12:11.163973"
+      "scraped_at": "2026-12-09T23:18:13.566490"
     },
     {
       "id": "6e8e4ed1935661e1",
@@ -300,7 +795,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.653928"
+      "scraped_at": "2026-12-09T23:18:09.986584"
     },
     {
       "id": "e509a7704c468941",
@@ -315,7 +810,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-08T20:12:07.658184"
+      "scraped_at": "2026-12-09T23:18:09.988197"
     },
     {
       "id": "b89f6fdc248a0aac",
@@ -330,7 +825,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-08T20:11:59.550792"
+      "scraped_at": "2026-12-09T23:18:01.628118"
     },
     {
       "id": "3ac19ab32e1cc2a2",
@@ -345,7 +840,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-08T20:12:07.657378"
+      "scraped_at": "2026-12-09T23:18:09.987446"
     },
     {
       "id": "6fc08a0436734f89",
@@ -360,7 +855,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-08T20:12:07.659765"
+      "scraped_at": "2026-12-09T23:18:09.989687"
     },
     {
       "id": "2fefded5029c28b6",
@@ -375,7 +870,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.659007"
+      "scraped_at": "2026-12-09T23:18:09.988996"
     },
     {
       "id": "44e07edd443311b1",
@@ -390,7 +885,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-08T20:11:59.552523"
+      "scraped_at": "2026-12-09T23:18:01.629816"
     },
     {
       "id": "47dec452b26b1a55",
@@ -405,7 +900,7 @@
         "AveiroOn",
         "Literatura"
       ],
-      "scraped_at": "2026-12-08T20:12:07.660628"
+      "scraped_at": "2026-12-09T23:18:09.991209"
     },
     {
       "id": "a6da5337982c4c69",
@@ -420,7 +915,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.661425"
+      "scraped_at": "2026-12-09T23:18:09.990443"
     },
     {
       "id": "181138e12b9a8afb",
@@ -435,7 +930,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.662469"
+      "scraped_at": "2026-12-09T23:18:09.992814"
     },
     {
       "id": "4ffa73dfac66c170",
@@ -450,7 +945,7 @@
         "AveiroOn",
         "Literatura"
       ],
-      "scraped_at": "2026-12-08T20:12:07.663423"
+      "scraped_at": "2026-12-09T23:18:09.991994"
     },
     {
       "id": "6b290bdbc656746c",
@@ -465,7 +960,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.664227"
+      "scraped_at": "2026-12-09T23:18:09.993612"
     },
     {
       "id": "bea52c23b1262ac5",
@@ -480,7 +975,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-08T20:12:07.667395"
+      "scraped_at": "2026-12-09T23:18:09.994374"
     },
     {
       "id": "0050b9c496f3edc9",
@@ -495,7 +990,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-08T20:11:59.553298"
+      "scraped_at": "2026-12-09T23:18:01.630692"
     },
     {
       "id": "3603259d0dacdaa8",
@@ -510,7 +1005,7 @@
         "AveiroOn",
         "Teatro_Danca"
       ],
-      "scraped_at": "2026-12-08T20:12:07.666569"
+      "scraped_at": "2026-12-09T23:18:09.995860"
     },
     {
       "id": "5742dbaf33b80e95",
@@ -525,7 +1020,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-08T20:12:07.665815"
+      "scraped_at": "2026-12-09T23:18:09.996996"
     },
     {
       "id": "e11d98f6819b8c20",
@@ -540,7 +1035,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.664967"
+      "scraped_at": "2026-12-09T23:18:09.995048"
     },
     {
       "id": "53f7f2bf4d770795",
@@ -555,7 +1050,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-08T20:11:59.554269"
+      "scraped_at": "2026-12-09T23:18:01.631628"
     },
     {
       "id": "7feb0655ce926d9d",
@@ -570,7 +1065,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-08T20:12:07.668229"
+      "scraped_at": "2026-12-09T23:18:09.997683"
     },
     {
       "id": "7ac7ba019b4428c9",
@@ -584,7 +1079,7 @@
       "tags": [
         "AveiroOn"
       ],
-      "scraped_at": "2026-12-08T20:12:07.668992"
+      "scraped_at": "2026-12-09T23:18:09.998421"
     },
     {
       "id": "017b38d7f5b132d4",
@@ -599,7 +1094,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-08T20:11:59.555148"
+      "scraped_at": "2026-12-09T23:18:01.632370"
     },
     {
       "id": "abd14eb8523d42a6",
@@ -614,7 +1109,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.669820"
+      "scraped_at": "2026-12-09T23:18:09.999132"
     },
     {
       "id": "80382f99214e106b",
@@ -629,7 +1124,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-08T20:12:07.670589"
+      "scraped_at": "2026-12-09T23:18:09.999930"
     },
     {
       "id": "e1ae8eb0c41bd3ca",
@@ -644,7 +1139,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-08T20:12:07.671445"
+      "scraped_at": "2026-12-09T23:18:10.000669"
     },
     {
       "id": "789731c9776cb7bc",
@@ -659,7 +1154,172 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-08T20:12:07.672306"
+      "scraped_at": "2026-12-09T23:18:10.001405"
+    },
+    {
+      "id": "fc50a9c1f57d47e3",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-01-07",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas-10/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/02/Tricot_2.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.002093"
+    },
+    {
+      "id": "0642691bbb52f75a",
+      "title": "MIP MOP: Música para Bebés por Beatriz Direito",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/mip-mop-musica-para-bebes-por-beatriz-direito/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/08/Beatriz-Direito_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Infantil"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.002837"
+    },
+    {
+      "id": "f79cda3f875c7309",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-01-14",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/04/boneca_tricot.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.004404"
+    },
+    {
+      "id": "89ca8417cefd01f6",
+      "title": "Histórias sensoriais por Soraia Picado",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/historias-sensoriais-por-soraia-picado-2/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/11/HistoriasSensoriais_Soraia_Picado_1.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Infantil"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.005298"
+    },
+    {
+      "id": "3bf319c7cddad255",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas-4/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/04/Tricot_4.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.006749"
+    },
+    {
+      "id": "5b1762cf0a00636c",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-01-21",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas-2/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/04/Tricot_4.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.006054"
+    },
+    {
+      "id": "e62f89a3483e5b07",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-01-28",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas-3/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/04/Tricot_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.007537"
+    },
+    {
+      "id": "ac0b2079b578adf8",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-02-04",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas-5/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/02/Tricot_4.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.008214"
+    },
+    {
+      "id": "4230ebf4be08fadd",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-02-11",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas-6/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/10/quartas_Tricot_4.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.008980"
+    },
+    {
+      "id": "05bfc375b6aee9f2",
+      "title": "Quintas com tricot e outras coisas",
+      "start_date": "2027-02-25",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/quintas-com-tricot-e-outras-coisas-7/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/02/Tricot_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.009685"
+    },
+    {
+      "id": "ebed6890bc136183",
+      "title": "MIP MOP: Música para Bebés por Beatriz Direito",
+      "start_date": "2027-02-27",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/mip-mop-musica-para-bebes-por-beatriz-direito-2/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/08/Beatriz-Direito_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Infantil"
+      ],
+      "scraped_at": "2026-12-09T23:18:10.011051"
     },
     {
       "id": "180322f545d75bbb",
@@ -674,7 +1334,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-08T20:12:07.673115"
+      "scraped_at": "2026-12-09T23:18:10.010340"
     }
   ]
 }
