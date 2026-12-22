@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T17:47:14.830758",
-  "total_events": 104,
+  "last_updated": "2026-12-22T15:43:57.886022",
+  "total_events": 102,
   "events": [
     {
       "id": "a2d0a7e29c2f1573",
@@ -45,7 +45,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-21T17:46:58.116434"
+      "scraped_at": "2026-12-22T15:43:46.604282"
     },
     {
       "id": "d5d7f7232b81400e",
@@ -60,7 +60,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.117351"
+      "scraped_at": "2026-12-22T15:43:46.606378"
     },
     {
       "id": "7382b50083a09bb3",
@@ -75,7 +75,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-21T17:46:58.102313"
+      "scraped_at": "2026-12-22T15:43:46.572809"
     },
     {
       "id": "b75503784888a152",
@@ -90,7 +90,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.103802"
+      "scraped_at": "2026-12-22T15:43:46.575732"
     },
     {
       "id": "aebe07045db1de2b",
@@ -105,7 +105,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.104303"
+      "scraped_at": "2026-12-22T15:43:46.576687"
     },
     {
       "id": "ec11df0f5d9950c2",
@@ -120,7 +120,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-21T17:46:58.105723"
+      "scraped_at": "2026-12-22T15:43:46.580751"
     },
     {
       "id": "e62fa10e83f4de3f",
@@ -135,7 +135,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.106182"
+      "scraped_at": "2026-12-22T15:43:46.581937"
     },
     {
       "id": "5a4408e9654085b5",
@@ -150,7 +150,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-21T17:46:58.106648"
+      "scraped_at": "2026-12-22T15:43:46.583033"
     },
     {
       "id": "99514097433a2fa4",
@@ -165,7 +165,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-21T17:46:58.107101"
+      "scraped_at": "2026-12-22T15:43:46.584111"
     },
     {
       "id": "d06b4d794391ef78",
@@ -180,7 +180,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.107578"
+      "scraped_at": "2026-12-22T15:43:46.585100"
     },
     {
       "id": "88d25f52bc4d039e",
@@ -195,7 +195,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.108069"
+      "scraped_at": "2026-12-22T15:43:46.586014"
     },
     {
       "id": "7c4c731b7e64c3df",
@@ -210,7 +210,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.108545"
+      "scraped_at": "2026-12-22T15:43:46.587018"
     },
     {
       "id": "fe556c934453ffe0",
@@ -225,7 +225,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.109457"
+      "scraped_at": "2026-12-22T15:43:46.589100"
     },
     {
       "id": "a1b9abb7ad7d1d4a",
@@ -240,7 +240,7 @@
         "Teatro Aveirense",
         "Conversa"
       ],
-      "scraped_at": "2026-12-21T17:46:58.109970"
+      "scraped_at": "2026-12-22T15:43:46.589983"
     },
     {
       "id": "34403fbb89be7eb9",
@@ -255,7 +255,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.110430"
+      "scraped_at": "2026-12-22T15:43:46.590921"
     },
     {
       "id": "aa2304cacfbd21e7",
@@ -270,7 +270,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-21T17:46:58.110889"
+      "scraped_at": "2026-12-22T15:43:46.591844"
     },
     {
       "id": "432f27871e9b984e",
@@ -285,7 +285,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-21T17:46:58.111834"
+      "scraped_at": "2026-12-22T15:43:46.594428"
     },
     {
       "id": "848c7cfbc17a03c9",
@@ -300,7 +300,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-21T17:46:58.112752"
+      "scraped_at": "2026-12-22T15:43:46.596416"
     },
     {
       "id": "19906529ebb8b326",
@@ -315,7 +315,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-21T17:46:58.113695"
+      "scraped_at": "2026-12-22T15:43:46.598398"
     },
     {
       "id": "766a4736e40385b9",
@@ -330,7 +330,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.114136"
+      "scraped_at": "2026-12-22T15:43:46.599398"
     },
     {
       "id": "014a0741f782cbc9",
@@ -345,7 +345,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.114586"
+      "scraped_at": "2026-12-22T15:43:46.600359"
     },
     {
       "id": "d81f36de0ad4fa2a",
@@ -360,7 +360,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-21T17:46:58.115041"
+      "scraped_at": "2026-12-22T15:43:46.601392"
     },
     {
       "id": "ee3daa8d18e03a16",
@@ -375,7 +375,7 @@
         "Teatro Aveirense",
         "Multidisciplinar"
       ],
-      "scraped_at": "2026-12-21T17:46:58.115986"
+      "scraped_at": "2026-12-22T15:43:46.603352"
     },
     {
       "id": "7eda07fbb6136e71",
@@ -390,7 +390,7 @@
         "Teatro Aveirense",
         "Multidisciplinar"
       ],
-      "scraped_at": "2026-12-21T17:46:58.116888"
+      "scraped_at": "2026-12-22T15:43:46.605378"
     },
     {
       "id": "2d5d54ed40a23a56",
@@ -405,7 +405,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.117809"
+      "scraped_at": "2026-12-22T15:43:46.607321"
     },
     {
       "id": "ca7b3bb61e1c2d1d",
@@ -420,7 +420,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-21T17:46:58.118337"
+      "scraped_at": "2026-12-22T15:43:46.608298"
     },
     {
       "id": "e54119129179a141",
@@ -435,7 +435,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.118821"
+      "scraped_at": "2026-12-22T15:43:46.609383"
     },
     {
       "id": "e909402e8130c198",
@@ -450,7 +450,7 @@
         "Teatro Aveirense",
         "Conversa"
       ],
-      "scraped_at": "2026-12-21T17:46:58.119296"
+      "scraped_at": "2026-12-22T15:43:46.610445"
     },
     {
       "id": "b7d998010eb3ff53",
@@ -465,7 +465,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-21T17:46:58.119839"
+      "scraped_at": "2026-12-22T15:43:46.611433"
     },
     {
       "id": "dfda7875a7d65339",
@@ -480,7 +480,7 @@
         "Teatro Aveirense",
         "Teatro de Marionetas"
       ],
-      "scraped_at": "2026-12-21T17:46:58.120304"
+      "scraped_at": "2026-12-22T15:43:46.612446"
     },
     {
       "id": "3bd207cef47fa30b",
@@ -495,7 +495,7 @@
         "Teatro Aveirense",
         "Teatro de Marionetas"
       ],
-      "scraped_at": "2026-12-21T17:46:58.120773"
+      "scraped_at": "2026-12-22T15:43:46.613377"
     },
     {
       "id": "6ac42b3d1a52f2f0",
@@ -510,7 +510,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-21T17:46:58.121228"
+      "scraped_at": "2026-12-22T15:43:46.614340"
     },
     {
       "id": "bb258938de688e32",
@@ -525,7 +525,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.121742"
+      "scraped_at": "2026-12-22T15:43:46.615305"
     },
     {
       "id": "71787874cd4f88f6",
@@ -540,7 +540,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.122715"
+      "scraped_at": "2026-12-22T15:43:46.617332"
     },
     {
       "id": "d5a0aa44d84dcc8b",
@@ -555,7 +555,7 @@
         "Teatro Aveirense",
         "Instalação"
       ],
-      "scraped_at": "2026-12-21T17:46:58.123278"
+      "scraped_at": "2026-12-22T15:43:46.618311"
     },
     {
       "id": "caa10be8caab1ac1",
@@ -570,7 +570,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-21T17:46:58.123892"
+      "scraped_at": "2026-12-22T15:43:46.619369"
     },
     {
       "id": "589712e7ffaa3aff",
@@ -585,7 +585,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-21T17:46:58.124517"
+      "scraped_at": "2026-12-22T15:43:46.620289"
     },
     {
       "id": "80be5987ee99b579",
@@ -600,7 +600,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:46:58.101293"
+      "scraped_at": "2026-12-22T15:43:46.570853"
     },
     {
       "id": "71a9d95496d125c0",
@@ -615,7 +615,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:46:58.101804"
+      "scraped_at": "2026-12-22T15:43:46.571811"
     },
     {
       "id": "0f7a4bf4be264135",
@@ -630,7 +630,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:46:58.103315"
+      "scraped_at": "2026-12-22T15:43:46.574723"
     },
     {
       "id": "e1beb20755855d2b",
@@ -645,7 +645,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:46:58.105259"
+      "scraped_at": "2026-12-22T15:43:46.579795"
     },
     {
       "id": "b1fce2adc50a1258",
@@ -660,7 +660,7 @@
         "Teatro Aveirense",
         "Poesia"
       ],
-      "scraped_at": "2026-12-21T17:46:58.104780"
+      "scraped_at": "2026-12-22T15:43:46.578681"
     },
     {
       "id": "40d183d51f207ec2",
@@ -675,37 +675,7 @@
         "Teatro Aveirense",
         "Visita Encenada"
       ],
-      "scraped_at": "2026-12-21T17:46:58.108995"
-    },
-    {
-      "id": "017b38d7f5b132d4",
-      "title": "The Loneliest Man in Town - Os Filmes das Nossas Terças",
-      "start_date": "2026-12-22",
-      "end_date": null,
-      "location": "Teatro Aveirense",
-      "url": "https://www.teatroaveirense.pt/pt/evento/the-loneliest-man-in-town/",
-      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/the-loneliest-man-in-town-os-filmes-das-nossas-tercas_img6b059040a3e31.jpg",
-      "source": "Teatro Aveirense",
-      "tags": [
-        "Teatro Aveirense",
-        "Cinema"
-      ],
-      "scraped_at": "2026-12-21T17:46:58.099519"
-    },
-    {
-      "id": "eb4f8474c4c21f61",
-      "title": "The Loneliest Man in Town | Os Filmes das Nossas Terças",
-      "start_date": "2026-12-22",
-      "end_date": null,
-      "location": "Aveiro",
-      "url": "https://aveiroon.cm-aveiro.pt/eventos/the-loneliest-man-in-town/",
-      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/Filmes_Tercas_Dez.jpg",
-      "source": "AveiroOn",
-      "tags": [
-        "AveiroOn",
-        "Cinema"
-      ],
-      "scraped_at": "2026-12-21T17:47:11.382630"
+      "scraped_at": "2026-12-22T15:43:46.588135"
     },
     {
       "id": "abd14eb8523d42a6",
@@ -720,7 +690,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.383073"
+      "scraped_at": "2026-12-22T15:43:53.606664"
     },
     {
       "id": "80382f99214e106b",
@@ -735,7 +705,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.383512"
+      "scraped_at": "2026-12-22T15:43:53.607577"
     },
     {
       "id": "e1ae8eb0c41bd3ca",
@@ -750,7 +720,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.383956"
+      "scraped_at": "2026-12-22T15:43:53.608418"
     },
     {
       "id": "789731c9776cb7bc",
@@ -765,7 +735,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.384380"
+      "scraped_at": "2026-12-22T15:43:53.609408"
     },
     {
       "id": "d66b26decd7a14fe",
@@ -780,7 +750,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:47:11.384824"
+      "scraped_at": "2026-12-22T15:43:53.610360"
     },
     {
       "id": "3f96b2191b056437",
@@ -795,7 +765,7 @@
         "AveiroOn",
         "Exposicoes"
       ],
-      "scraped_at": "2026-12-21T17:47:11.385274"
+      "scraped_at": "2026-12-22T15:43:53.611352"
     },
     {
       "id": "b342108fc2eb91e9",
@@ -810,7 +780,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.386359"
+      "scraped_at": "2026-12-22T15:43:53.613291"
     },
     {
       "id": "42f36233350da50f",
@@ -825,7 +795,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-21T17:47:11.385856"
+      "scraped_at": "2026-12-22T15:43:53.612253"
     },
     {
       "id": "fc50a9c1f57d47e3",
@@ -840,7 +810,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.386852"
+      "scraped_at": "2026-12-22T15:43:53.614536"
     },
     {
       "id": "0642691bbb52f75a",
@@ -855,7 +825,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-21T17:47:11.388429"
+      "scraped_at": "2026-12-22T15:43:53.617420"
     },
     {
       "id": "a6f52212a12df6b3",
@@ -870,7 +840,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.387391"
+      "scraped_at": "2026-12-22T15:43:53.615603"
     },
     {
       "id": "2ffa3787f2105526",
@@ -885,7 +855,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.387887"
+      "scraped_at": "2026-12-22T15:43:53.616500"
     },
     {
       "id": "68dd37ab0adab690",
@@ -900,7 +870,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:47:11.388897"
+      "scraped_at": "2026-12-22T15:43:53.618515"
     },
     {
       "id": "36db07d1db7b2f8c",
@@ -915,7 +885,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.389373"
+      "scraped_at": "2026-12-22T15:43:53.619601"
     },
     {
       "id": "f79cda3f875c7309",
@@ -930,7 +900,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.389842"
+      "scraped_at": "2026-12-22T15:43:53.620687"
     },
     {
       "id": "89ca8417cefd01f6",
@@ -945,7 +915,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-21T17:47:11.390995"
+      "scraped_at": "2026-12-22T15:43:53.623401"
     },
     {
       "id": "ecd73ba318a3d430",
@@ -960,7 +930,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.390308"
+      "scraped_at": "2026-12-22T15:43:53.622030"
     },
     {
       "id": "ec9aa1af101e9fea",
@@ -975,7 +945,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:47:11.391475"
+      "scraped_at": "2026-12-22T15:43:53.624879"
     },
     {
       "id": "e5953903f79e4819",
@@ -990,7 +960,7 @@
         "AveiroOn",
         "Literatura"
       ],
-      "scraped_at": "2026-12-21T17:47:11.392412"
+      "scraped_at": "2026-12-22T15:43:53.627546"
     },
     {
       "id": "a623fadab973201a",
@@ -1005,7 +975,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.392866"
+      "scraped_at": "2026-12-22T15:43:53.628673"
     },
     {
       "id": "0232304c48c42969",
@@ -1020,7 +990,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-21T17:47:11.391935"
+      "scraped_at": "2026-12-22T15:43:53.626100"
     },
     {
       "id": "3bf319c7cddad255",
@@ -1035,7 +1005,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.393832"
+      "scraped_at": "2026-12-22T15:43:53.630754"
     },
     {
       "id": "5b1762cf0a00636c",
@@ -1050,7 +1020,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.393339"
+      "scraped_at": "2026-12-22T15:43:53.629674"
     },
     {
       "id": "f53e2b2882bd1b9f",
@@ -1065,7 +1035,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-21T17:47:11.394353"
+      "scraped_at": "2026-12-22T15:43:53.631724"
     },
     {
       "id": "77a599a6dd1b94dd",
@@ -1080,7 +1050,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-21T17:47:11.395406"
+      "scraped_at": "2026-12-22T15:43:53.633681"
     },
     {
       "id": "c7037e706e57b806",
@@ -1095,7 +1065,7 @@
         "AveiroOn",
         "Exposicoes"
       ],
-      "scraped_at": "2026-12-21T17:47:11.394926"
+      "scraped_at": "2026-12-22T15:43:53.632580"
     },
     {
       "id": "7f38a326ff16e9b0",
@@ -1110,7 +1080,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.396574"
+      "scraped_at": "2026-12-22T15:43:53.635602"
     },
     {
       "id": "b91e4885b41f9ebf",
@@ -1125,7 +1095,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.395865"
+      "scraped_at": "2026-12-22T15:43:53.634583"
     },
     {
       "id": "dd61bdf013f0db18",
@@ -1140,7 +1110,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.397019"
+      "scraped_at": "2026-12-22T15:43:53.636469"
     },
     {
       "id": "f27ee0d7ec33a199",
@@ -1155,7 +1125,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-21T17:47:11.397459"
+      "scraped_at": "2026-12-22T15:43:53.637431"
     },
     {
       "id": "7cd0861814cb6e93",
@@ -1170,7 +1140,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.397888"
+      "scraped_at": "2026-12-22T15:43:53.638611"
     },
     {
       "id": "e62f89a3483e5b07",
@@ -1185,7 +1155,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.399236"
+      "scraped_at": "2026-12-22T15:43:53.641453"
     },
     {
       "id": "d3e2f8cca44971a1",
@@ -1200,7 +1170,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.398346"
+      "scraped_at": "2026-12-22T15:43:53.639581"
     },
     {
       "id": "31685fc2b119b0d6",
@@ -1215,7 +1185,7 @@
         "AveiroOn",
         "Teatro_Danca"
       ],
-      "scraped_at": "2026-12-21T17:47:11.398796"
+      "scraped_at": "2026-12-22T15:43:53.640588"
     },
     {
       "id": "774437be97a35492",
@@ -1230,7 +1200,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-21T17:47:11.399761"
+      "scraped_at": "2026-12-22T15:43:53.642432"
     },
     {
       "id": "1937aa3fa303687f",
@@ -1245,7 +1215,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-21T17:47:11.400725"
+      "scraped_at": "2026-12-22T15:43:53.644479"
     },
     {
       "id": "c0bb13ce7aae0f26",
@@ -1260,7 +1230,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.400232"
+      "scraped_at": "2026-12-22T15:43:53.643477"
     },
     {
       "id": "ac0b2079b578adf8",
@@ -1275,7 +1245,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.401298"
+      "scraped_at": "2026-12-22T15:43:53.645337"
     },
     {
       "id": "117a5c55998e4eb1",
@@ -1290,7 +1260,7 @@
         "AveiroOn",
         "Teatro_Danca"
       ],
-      "scraped_at": "2026-12-21T17:47:11.402594"
+      "scraped_at": "2026-12-22T15:43:53.646645"
     },
     {
       "id": "8c0eec1225952c0d",
@@ -1305,7 +1275,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.403301"
+      "scraped_at": "2026-12-22T15:43:53.647692"
     },
     {
       "id": "48b33f4dbc826562",
@@ -1320,7 +1290,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.403855"
+      "scraped_at": "2026-12-22T15:43:53.648686"
     },
     {
       "id": "4230ebf4be08fadd",
@@ -1335,7 +1305,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.404399"
+      "scraped_at": "2026-12-22T15:43:53.649592"
     },
     {
       "id": "f6e13a440709cfb3",
@@ -1350,7 +1320,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.404931"
+      "scraped_at": "2026-12-22T15:43:53.650452"
     },
     {
       "id": "af0ef6246c6a9953",
@@ -1365,7 +1335,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.405555"
+      "scraped_at": "2026-12-22T15:43:53.651393"
     },
     {
       "id": "3e7e19236abfd64c",
@@ -1380,7 +1350,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.406055"
+      "scraped_at": "2026-12-22T15:43:53.652272"
     },
     {
       "id": "d2a740c0e3264a86",
@@ -1395,7 +1365,7 @@
         "AveiroOn",
         "Literatura"
       ],
-      "scraped_at": "2026-12-21T17:47:11.407066"
+      "scraped_at": "2026-12-22T15:43:53.654374"
     },
     {
       "id": "a6da5337982c4c69",
@@ -1410,7 +1380,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.406563"
+      "scraped_at": "2026-12-22T15:43:53.653185"
     },
     {
       "id": "6641112a25a5b848",
@@ -1425,7 +1395,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-21T17:47:11.407556"
+      "scraped_at": "2026-12-22T15:43:53.655287"
     },
     {
       "id": "6494c50f22705487",
@@ -1440,7 +1410,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.408567"
+      "scraped_at": "2026-12-22T15:43:53.657191"
     },
     {
       "id": "f6d60a295422cae0",
@@ -1455,7 +1425,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.408073"
+      "scraped_at": "2026-12-22T15:43:53.656299"
     },
     {
       "id": "351aaaa3dabb1801",
@@ -1470,7 +1440,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.409064"
+      "scraped_at": "2026-12-22T15:43:53.658110"
     },
     {
       "id": "05bfc375b6aee9f2",
@@ -1485,7 +1455,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.409532"
+      "scraped_at": "2026-12-22T15:43:53.659023"
     },
     {
       "id": "ebed6890bc136183",
@@ -1500,7 +1470,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-21T17:47:11.410493"
+      "scraped_at": "2026-12-22T15:43:53.660859"
     },
     {
       "id": "180322f545d75bbb",
@@ -1515,7 +1485,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-21T17:47:11.410019"
+      "scraped_at": "2026-12-22T15:43:53.659962"
     },
     {
       "id": "53b0cd79d7fbae1c",
@@ -1530,7 +1500,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-21T17:47:11.410961"
+      "scraped_at": "2026-12-22T15:43:53.662156"
     },
     {
       "id": "f4dfbe7a14074693",
@@ -1545,7 +1515,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.412096"
+      "scraped_at": "2026-12-22T15:43:53.664381"
     },
     {
       "id": "58ed7529b5e4bf92",
@@ -1560,7 +1530,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-21T17:47:11.411537"
+      "scraped_at": "2026-12-22T15:43:53.663318"
     }
   ]
 }
