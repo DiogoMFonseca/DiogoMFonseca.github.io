@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T16:13:34.822284",
-  "total_events": 101,
+  "last_updated": "2027-01-01T16:31:31.594565",
+  "total_events": 154,
   "events": [
     {
       "id": "a2d0a7e29c2f1573",
@@ -45,7 +45,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-31T16:13:23.682110"
+      "scraped_at": "2027-01-01T16:31:18.932184"
     },
     {
       "id": "d5d7f7232b81400e",
@@ -60,7 +60,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.683844"
+      "scraped_at": "2027-01-01T16:31:18.934016"
     },
     {
       "id": "7382b50083a09bb3",
@@ -75,7 +75,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-31T16:13:23.655139"
+      "scraped_at": "2027-01-01T16:31:18.895993"
     },
     {
       "id": "b75503784888a152",
@@ -90,7 +90,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.657858"
+      "scraped_at": "2027-01-01T16:31:18.898476"
     },
     {
       "id": "aebe07045db1de2b",
@@ -105,7 +105,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.658728"
+      "scraped_at": "2027-01-01T16:31:18.899349"
     },
     {
       "id": "ec11df0f5d9950c2",
@@ -120,7 +120,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-31T16:13:23.661332"
+      "scraped_at": "2027-01-01T16:31:18.901864"
     },
     {
       "id": "e62fa10e83f4de3f",
@@ -135,7 +135,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.662200"
+      "scraped_at": "2027-01-01T16:31:18.902676"
     },
     {
       "id": "5a4408e9654085b5",
@@ -150,7 +150,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-31T16:13:23.663191"
+      "scraped_at": "2027-01-01T16:31:18.903547"
     },
     {
       "id": "99514097433a2fa4",
@@ -165,7 +165,7 @@
         "Teatro Aveirense",
         "Teatro"
       ],
-      "scraped_at": "2026-12-31T16:13:23.664105"
+      "scraped_at": "2027-01-01T16:31:18.904344"
     },
     {
       "id": "d06b4d794391ef78",
@@ -180,7 +180,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.664943"
+      "scraped_at": "2027-01-01T16:31:18.905181"
     },
     {
       "id": "88d25f52bc4d039e",
@@ -195,7 +195,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.665862"
+      "scraped_at": "2027-01-01T16:31:18.905966"
     },
     {
       "id": "7c4c731b7e64c3df",
@@ -210,7 +210,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.666702"
+      "scraped_at": "2027-01-01T16:31:18.906844"
     },
     {
       "id": "fe556c934453ffe0",
@@ -225,7 +225,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.668437"
+      "scraped_at": "2027-01-01T16:31:18.908625"
     },
     {
       "id": "a1b9abb7ad7d1d4a",
@@ -240,7 +240,7 @@
         "Teatro Aveirense",
         "Conversa"
       ],
-      "scraped_at": "2026-12-31T16:13:23.669301"
+      "scraped_at": "2027-01-01T16:31:18.909509"
     },
     {
       "id": "34403fbb89be7eb9",
@@ -255,7 +255,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.670174"
+      "scraped_at": "2027-01-01T16:31:18.910961"
     },
     {
       "id": "aa2304cacfbd21e7",
@@ -270,7 +270,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-31T16:13:23.670967"
+      "scraped_at": "2027-01-01T16:31:18.911895"
     },
     {
       "id": "432f27871e9b984e",
@@ -285,7 +285,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-31T16:13:23.673129"
+      "scraped_at": "2027-01-01T16:31:18.913772"
     },
     {
       "id": "848c7cfbc17a03c9",
@@ -300,7 +300,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-31T16:13:23.674961"
+      "scraped_at": "2027-01-01T16:31:18.918744"
     },
     {
       "id": "19906529ebb8b326",
@@ -315,7 +315,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-31T16:13:23.676765"
+      "scraped_at": "2027-01-01T16:31:18.921691"
     },
     {
       "id": "766a4736e40385b9",
@@ -330,7 +330,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.677696"
+      "scraped_at": "2027-01-01T16:31:18.922625"
     },
     {
       "id": "014a0741f782cbc9",
@@ -345,7 +345,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.678643"
+      "scraped_at": "2027-01-01T16:31:18.923524"
     },
     {
       "id": "d81f36de0ad4fa2a",
@@ -360,7 +360,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-31T16:13:23.679486"
+      "scraped_at": "2027-01-01T16:31:18.924428"
     },
     {
       "id": "ee3daa8d18e03a16",
@@ -375,7 +375,7 @@
         "Teatro Aveirense",
         "Multidisciplinar"
       ],
-      "scraped_at": "2026-12-31T16:13:23.681196"
+      "scraped_at": "2027-01-01T16:31:18.926188"
     },
     {
       "id": "7eda07fbb6136e71",
@@ -390,7 +390,7 @@
         "Teatro Aveirense",
         "Multidisciplinar"
       ],
-      "scraped_at": "2026-12-31T16:13:23.683015"
+      "scraped_at": "2027-01-01T16:31:18.933130"
     },
     {
       "id": "2d5d54ed40a23a56",
@@ -405,7 +405,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.684737"
+      "scraped_at": "2027-01-01T16:31:18.934999"
     },
     {
       "id": "ca7b3bb61e1c2d1d",
@@ -420,7 +420,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-31T16:13:23.685534"
+      "scraped_at": "2027-01-01T16:31:18.935884"
     },
     {
       "id": "e54119129179a141",
@@ -435,7 +435,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.686365"
+      "scraped_at": "2027-01-01T16:31:18.937013"
     },
     {
       "id": "e909402e8130c198",
@@ -450,7 +450,7 @@
         "Teatro Aveirense",
         "Conversa"
       ],
-      "scraped_at": "2026-12-31T16:13:23.687150"
+      "scraped_at": "2027-01-01T16:31:18.937817"
     },
     {
       "id": "b7d998010eb3ff53",
@@ -465,7 +465,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-31T16:13:23.687948"
+      "scraped_at": "2027-01-01T16:31:18.938738"
     },
     {
       "id": "dfda7875a7d65339",
@@ -480,7 +480,7 @@
         "Teatro Aveirense",
         "Teatro de Marionetas"
       ],
-      "scraped_at": "2026-12-31T16:13:23.688955"
+      "scraped_at": "2027-01-01T16:31:18.939551"
     },
     {
       "id": "3bd207cef47fa30b",
@@ -495,7 +495,7 @@
         "Teatro Aveirense",
         "Teatro de Marionetas"
       ],
-      "scraped_at": "2026-12-31T16:13:23.706052"
+      "scraped_at": "2027-01-01T16:31:18.940446"
     },
     {
       "id": "6ac42b3d1a52f2f0",
@@ -510,7 +510,7 @@
         "Teatro Aveirense",
         "Stand Up"
       ],
-      "scraped_at": "2026-12-31T16:13:23.707038"
+      "scraped_at": "2027-01-01T16:31:18.941294"
     },
     {
       "id": "bb258938de688e32",
@@ -525,7 +525,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.707955"
+      "scraped_at": "2027-01-01T16:31:18.942172"
     },
     {
       "id": "71787874cd4f88f6",
@@ -540,7 +540,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.709747"
+      "scraped_at": "2027-01-01T16:31:18.943869"
     },
     {
       "id": "d5a0aa44d84dcc8b",
@@ -555,7 +555,7 @@
         "Teatro Aveirense",
         "Instalação"
       ],
-      "scraped_at": "2026-12-31T16:13:23.710695"
+      "scraped_at": "2027-01-01T16:31:18.944755"
     },
     {
       "id": "caa10be8caab1ac1",
@@ -570,7 +570,7 @@
         "Teatro Aveirense",
         "Dança"
       ],
-      "scraped_at": "2026-12-31T16:13:23.711597"
+      "scraped_at": "2027-01-01T16:31:18.945652"
     },
     {
       "id": "589712e7ffaa3aff",
@@ -585,7 +585,7 @@
         "Teatro Aveirense",
         "Música"
       ],
-      "scraped_at": "2026-12-31T16:13:23.712453"
+      "scraped_at": "2027-01-01T16:31:18.946556"
     },
     {
       "id": "80be5987ee99b579",
@@ -600,7 +600,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:23.653291"
+      "scraped_at": "2027-01-01T16:31:18.894227"
     },
     {
       "id": "71a9d95496d125c0",
@@ -615,7 +615,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:23.654280"
+      "scraped_at": "2027-01-01T16:31:18.895119"
     },
     {
       "id": "0f7a4bf4be264135",
@@ -630,7 +630,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:23.656937"
+      "scraped_at": "2027-01-01T16:31:18.897700"
     },
     {
       "id": "e1beb20755855d2b",
@@ -645,7 +645,7 @@
         "Teatro Aveirense",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:23.660461"
+      "scraped_at": "2027-01-01T16:31:18.901029"
     },
     {
       "id": "b1fce2adc50a1258",
@@ -660,7 +660,7 @@
         "Teatro Aveirense",
         "Poesia"
       ],
-      "scraped_at": "2026-12-31T16:13:23.659623"
+      "scraped_at": "2027-01-01T16:31:18.900161"
     },
     {
       "id": "40d183d51f207ec2",
@@ -675,7 +675,7 @@
         "Teatro Aveirense",
         "Visita Encenada"
       ],
-      "scraped_at": "2026-12-31T16:13:23.667603"
+      "scraped_at": "2027-01-01T16:31:18.907773"
     },
     {
       "id": "d66b26decd7a14fe",
@@ -690,7 +690,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:31.725116"
+      "scraped_at": "2027-01-01T16:31:28.282768"
     },
     {
       "id": "3f96b2191b056437",
@@ -705,7 +705,7 @@
         "AveiroOn",
         "Exposicoes"
       ],
-      "scraped_at": "2026-12-31T16:13:31.725983"
+      "scraped_at": "2027-01-01T16:31:28.283695"
     },
     {
       "id": "b342108fc2eb91e9",
@@ -720,7 +720,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.727771"
+      "scraped_at": "2027-01-01T16:31:28.286960"
     },
     {
       "id": "42f36233350da50f",
@@ -735,7 +735,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-31T16:13:31.726860"
+      "scraped_at": "2027-01-01T16:31:28.285973"
     },
     {
       "id": "fc50a9c1f57d47e3",
@@ -750,7 +750,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.728648"
+      "scraped_at": "2027-01-01T16:31:28.287914"
     },
     {
       "id": "1d12b2a3ef6daf86",
@@ -765,7 +765,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.746053"
+      "scraped_at": "2027-01-01T16:31:28.289747"
     },
     {
       "id": "0642691bbb52f75a",
@@ -780,7 +780,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-31T16:13:31.747193"
+      "scraped_at": "2027-01-01T16:31:28.290759"
     },
     {
       "id": "a6f52212a12df6b3",
@@ -795,7 +795,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-31T16:13:31.748134"
+      "scraped_at": "2027-01-01T16:31:28.291819"
     },
     {
       "id": "2ffa3787f2105526",
@@ -810,7 +810,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.749277"
+      "scraped_at": "2027-01-01T16:31:28.292800"
     },
     {
       "id": "68dd37ab0adab690",
@@ -825,7 +825,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:31.750206"
+      "scraped_at": "2027-01-01T16:31:28.293891"
     },
     {
       "id": "36db07d1db7b2f8c",
@@ -840,7 +840,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.751125"
+      "scraped_at": "2027-01-01T16:31:28.294920"
     },
     {
       "id": "f79cda3f875c7309",
@@ -855,7 +855,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.752194"
+      "scraped_at": "2027-01-01T16:31:28.405384"
     },
     {
       "id": "89ca8417cefd01f6",
@@ -870,7 +870,22 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-31T16:13:31.753147"
+      "scraped_at": "2027-01-01T16:31:28.406685"
+    },
+    {
+      "id": "7fcb1e284d87c0f3",
+      "title": "Quebra-Cabeças - Cláudia Nóvoa",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/quebra-cabecas/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/quebra-cabecas-claudia-novoa_img6b1039cc38142.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Dança"
+      ],
+      "scraped_at": "2027-01-01T16:31:18.896858"
     },
     {
       "id": "ecd73ba318a3d430",
@@ -885,7 +900,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.754184"
+      "scraped_at": "2027-01-01T16:31:28.407514"
     },
     {
       "id": "ec9aa1af101e9fea",
@@ -900,7 +915,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:31.755064"
+      "scraped_at": "2027-01-01T16:31:28.408337"
     },
     {
       "id": "e5953903f79e4819",
@@ -915,7 +930,7 @@
         "AveiroOn",
         "Literatura"
       ],
-      "scraped_at": "2026-12-31T16:13:31.756022"
+      "scraped_at": "2027-01-01T16:31:28.409171"
     },
     {
       "id": "a623fadab973201a",
@@ -930,7 +945,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.756886"
+      "scraped_at": "2027-01-01T16:31:28.410112"
     },
     {
       "id": "0232304c48c42969",
@@ -945,7 +960,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-31T16:13:31.757768"
+      "scraped_at": "2027-01-01T16:31:28.411189"
     },
     {
       "id": "3bf319c7cddad255",
@@ -960,7 +975,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.759543"
+      "scraped_at": "2027-01-01T16:31:28.412991"
     },
     {
       "id": "5b1762cf0a00636c",
@@ -975,7 +990,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.758683"
+      "scraped_at": "2027-01-01T16:31:28.412170"
     },
     {
       "id": "f53e2b2882bd1b9f",
@@ -990,7 +1005,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-31T16:13:31.760543"
+      "scraped_at": "2027-01-01T16:31:28.413831"
     },
     {
       "id": "77a599a6dd1b94dd",
@@ -1005,7 +1020,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-31T16:13:31.761628"
+      "scraped_at": "2027-01-01T16:31:28.414917"
     },
     {
       "id": "c7037e706e57b806",
@@ -1020,7 +1035,7 @@
         "AveiroOn",
         "Exposicoes"
       ],
-      "scraped_at": "2026-12-31T16:13:31.762642"
+      "scraped_at": "2027-01-01T16:31:28.415912"
     },
     {
       "id": "7f38a326ff16e9b0",
@@ -1035,7 +1050,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.763485"
+      "scraped_at": "2027-01-01T16:31:28.416836"
     },
     {
       "id": "b91e4885b41f9ebf",
@@ -1050,7 +1065,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.764445"
+      "scraped_at": "2027-01-01T16:31:28.417689"
     },
     {
       "id": "dd61bdf013f0db18",
@@ -1065,7 +1080,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-31T16:13:31.765459"
+      "scraped_at": "2027-01-01T16:31:28.418573"
     },
     {
       "id": "f27ee0d7ec33a199",
@@ -1080,7 +1095,7 @@
         "AveiroOn",
         "Cinema"
       ],
-      "scraped_at": "2026-12-31T16:13:31.766272"
+      "scraped_at": "2027-01-01T16:31:28.437989"
     },
     {
       "id": "7cd0861814cb6e93",
@@ -1095,7 +1110,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.767111"
+      "scraped_at": "2027-01-01T16:31:28.451876"
     },
     {
       "id": "e62f89a3483e5b07",
@@ -1110,7 +1125,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.767901"
+      "scraped_at": "2027-01-01T16:31:28.452883"
     },
     {
       "id": "d3e2f8cca44971a1",
@@ -1125,7 +1140,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-31T16:13:31.769834"
+      "scraped_at": "2027-01-01T16:31:28.454674"
     },
     {
       "id": "31685fc2b119b0d6",
@@ -1140,7 +1155,7 @@
         "AveiroOn",
         "Teatro_Danca"
       ],
-      "scraped_at": "2026-12-31T16:13:31.768937"
+      "scraped_at": "2027-01-01T16:31:28.453830"
     },
     {
       "id": "774437be97a35492",
@@ -1155,7 +1170,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-31T16:13:31.770688"
+      "scraped_at": "2027-01-01T16:31:28.455617"
     },
     {
       "id": "1937aa3fa303687f",
@@ -1170,7 +1185,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-31T16:13:31.771555"
+      "scraped_at": "2027-01-01T16:31:28.456479"
     },
     {
       "id": "c0bb13ce7aae0f26",
@@ -1185,7 +1200,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.772413"
+      "scraped_at": "2027-01-01T16:31:28.457403"
     },
     {
       "id": "ac0b2079b578adf8",
@@ -1200,7 +1215,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.773350"
+      "scraped_at": "2027-01-01T16:31:28.458237"
     },
     {
       "id": "117a5c55998e4eb1",
@@ -1215,7 +1230,7 @@
         "AveiroOn",
         "Teatro_Danca"
       ],
-      "scraped_at": "2026-12-31T16:13:31.774205"
+      "scraped_at": "2027-01-01T16:31:28.459816"
     },
     {
       "id": "8c0eec1225952c0d",
@@ -1230,7 +1245,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.775061"
+      "scraped_at": "2027-01-01T16:31:28.462273"
     },
     {
       "id": "4686e7217422600e",
@@ -1245,7 +1260,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-31T16:13:31.775909"
+      "scraped_at": "2027-01-01T16:31:28.463194"
     },
     {
       "id": "458ea44fbff6e988",
@@ -1260,7 +1275,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-31T16:13:31.776850"
+      "scraped_at": "2027-01-01T16:31:28.464165"
     },
     {
       "id": "48b33f4dbc826562",
@@ -1275,7 +1290,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.777787"
+      "scraped_at": "2027-01-01T16:31:28.465031"
     },
     {
       "id": "4230ebf4be08fadd",
@@ -1290,7 +1305,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.778832"
+      "scraped_at": "2027-01-01T16:31:28.466217"
     },
     {
       "id": "f6e13a440709cfb3",
@@ -1305,7 +1320,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.779799"
+      "scraped_at": "2027-01-01T16:31:28.467035"
     },
     {
       "id": "af0ef6246c6a9953",
@@ -1320,7 +1335,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-31T16:13:31.780672"
+      "scraped_at": "2027-01-01T16:31:28.467910"
     },
     {
       "id": "3e7e19236abfd64c",
@@ -1335,7 +1350,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.781533"
+      "scraped_at": "2027-01-01T16:31:28.468720"
     },
     {
       "id": "d2a740c0e3264a86",
@@ -1350,7 +1365,7 @@
         "AveiroOn",
         "Literatura"
       ],
-      "scraped_at": "2026-12-31T16:13:31.783294"
+      "scraped_at": "2027-01-01T16:31:28.470547"
     },
     {
       "id": "a6da5337982c4c69",
@@ -1365,7 +1380,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.782408"
+      "scraped_at": "2027-01-01T16:31:28.469677"
     },
     {
       "id": "6641112a25a5b848",
@@ -1380,7 +1395,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-31T16:13:31.787277"
+      "scraped_at": "2027-01-01T16:31:28.471404"
     },
     {
       "id": "6494c50f22705487",
@@ -1395,7 +1410,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.790806"
+      "scraped_at": "2027-01-01T16:31:28.472213"
     },
     {
       "id": "f6d60a295422cae0",
@@ -1410,7 +1425,22 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.791750"
+      "scraped_at": "2027-01-01T16:31:28.473045"
+    },
+    {
+      "id": "374825c6f22e4a37",
+      "title": "O Palácio do Cidadãos - Rui Pires",
+      "start_date": "2027-02-23",
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/o-palacio-do-cidadaos/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/o-palacio-do-cidadaos-rui-pires_img6b1bd13642bdf.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Cinema"
+      ],
+      "scraped_at": "2027-01-01T16:31:18.912804"
     },
     {
       "id": "351aaaa3dabb1801",
@@ -1425,7 +1455,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.792678"
+      "scraped_at": "2027-01-01T16:31:28.474090"
     },
     {
       "id": "05bfc375b6aee9f2",
@@ -1440,7 +1470,22 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.793590"
+      "scraped_at": "2027-01-01T16:31:28.475943"
+    },
+    {
+      "id": "90f264ff851ad75c",
+      "title": "António Zambujo - Oração ao Tempo",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-27",
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/antonio-zambujo/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/antonio-zambujo-oracao-ao-tempo_img6ab26113e9079.png",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2027-01-01T16:31:18.914649"
     },
     {
       "id": "ebed6890bc136183",
@@ -1455,7 +1500,7 @@
         "AveiroOn",
         "Infantil"
       ],
-      "scraped_at": "2026-12-31T16:13:31.795704"
+      "scraped_at": "2027-01-01T16:31:28.477638"
     },
     {
       "id": "180322f545d75bbb",
@@ -1470,7 +1515,7 @@
         "AveiroOn",
         "Musica"
       ],
-      "scraped_at": "2026-12-31T16:13:31.794632"
+      "scraped_at": "2027-01-01T16:31:28.476751"
     },
     {
       "id": "53b0cd79d7fbae1c",
@@ -1485,7 +1530,7 @@
         "AveiroOn",
         "Eventos"
       ],
-      "scraped_at": "2026-12-31T16:13:31.796637"
+      "scraped_at": "2027-01-01T16:31:28.479197"
     },
     {
       "id": "f4dfbe7a14074693",
@@ -1500,7 +1545,7 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-31T16:13:31.797480"
+      "scraped_at": "2027-01-01T16:31:28.480525"
     },
     {
       "id": "58ed7529b5e4bf92",
@@ -1515,7 +1560,756 @@
         "AveiroOn",
         "Feiras"
       ],
-      "scraped_at": "2026-12-31T16:13:31.798345"
+      "scraped_at": "2027-01-01T16:31:28.482051"
+    },
+    {
+      "id": "4f7b2a5017b2c111",
+      "title": "Cristina Branco - Menina, Branco, Eva",
+      "start_date": "2027-03-04",
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/cristina/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/cristina-branco-menina-branco-eva_img6ac514f70b057.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2027-01-01T16:31:18.920770"
+    },
+    {
+      "id": "db591434f123be52",
+      "title": "Clareira | Pedro Lamares",
+      "start_date": "2027-03-06",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/clareira-pedro-lamares-3/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/clareira.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.483101"
+    },
+    {
+      "id": "9c75de28d0fd6914",
+      "title": "Artes no Canal | Março",
+      "start_date": "2027-03-13",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/artes-no-canal-marco/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/artes1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.483888"
+    },
+    {
+      "id": "62515da279dfe8cd",
+      "title": "Dêem-me um Príncipe! - Beatriz Brás e Martim Sousa Tavares",
+      "start_date": "2027-03-19",
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/deem-me-um-principe-v/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/deem-me-um-principe-beatriz-bras-e-martim-sousa-tavares_img6b116e592d712.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Multidisciplinar"
+      ],
+      "scraped_at": "2027-01-01T16:31:18.925289"
+    },
+    {
+      "id": "e1a29e7145f09b0e",
+      "title": "Feira das Velharias | Março",
+      "start_date": "2027-03-21",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-das-velharias-marco/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/Feira_das_Velharias.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.484724"
+    },
+    {
+      "id": "7c33a0f95f0f5d01",
+      "title": "Artes no Canal | Edição Páscoa",
+      "start_date": "2027-03-27",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/artes-no-canal-edicao-pascoa/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/artes1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.485516"
+    },
+    {
+      "id": "c8cb68feff2fa31e",
+      "title": "Artes no Canal | Abril",
+      "start_date": "2027-04-10",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/artes-no-canal-abril/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/artes1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.486300"
+    },
+    {
+      "id": "02d1977038429165",
+      "title": "Clareira | Pedro Lamares",
+      "start_date": "2027-04-17",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/clareira-pedro-lamares-4/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/clareira.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.487107"
+    },
+    {
+      "id": "c383ae9ccbcb50f2",
+      "title": "Feira das Velharias | Abril",
+      "start_date": "2027-04-18",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-das-velharias-abril/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/Maquinas_Exrever_1_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.487863"
+    },
+    {
+      "id": "7c11191e5a92ca28",
+      "title": "Benjamin Clementine - Back to Basis",
+      "start_date": "2027-04-28",
+      "end_date": null,
+      "location": "Teatro Aveirense",
+      "url": "https://www.teatroaveirense.pt/pt/evento/benjamin-clementine/",
+      "image_url": "https://www.teatroaveirense.pt/imagens/eventos/benjamin-clementine_img6b081df0b0b24.jpg",
+      "source": "Teatro Aveirense",
+      "tags": [
+        "Teatro Aveirense",
+        "Música"
+      ],
+      "scraped_at": "2027-01-01T16:31:18.943060"
+    },
+    {
+      "id": "b1da48d89d3a3231",
+      "title": "Artes no Canal | Maio",
+      "start_date": "2027-05-08",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/artes-no-canal-maio/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/artes1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.488657"
+    },
+    {
+      "id": "32d23fe85f1be92f",
+      "title": "157.º Aniversário de Francisco de Lacerda",
+      "start_date": "2027-05-09",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/157-o-aniversario-de-francisco-de-lacerda/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/04/lacerda1.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Musica"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.248791"
+    },
+    {
+      "id": "5b3ec4577f92e3e0",
+      "title": "Feira das Velharias | Maio",
+      "start_date": "2027-05-23",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-das-velharias-maio/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/HFD_0901_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.489393"
+    },
+    {
+      "id": "31d259e18073bfed",
+      "title": "Aconselhamento Educacional",
+      "start_date": "2027-05-27",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/aconselhamento-educacional-2/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/03/Aconselhamento_mai.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.250084"
+    },
+    {
+      "id": "51462038a6b42acf",
+      "title": "Feira dos 28 | Maio",
+      "start_date": "2027-05-28",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-dos-28-maio/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/grelhadores.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.490152"
+    },
+    {
+      "id": "ffb72d8d1edbfa6a",
+      "title": "Mais que pó-de-arroz. Mulheres em 1900",
+      "start_date": "2027-06-10",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/mais-que-po-de-arroz-mulheres-em-1900/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/exposicao_po_de_arroz_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.251061"
+    },
+    {
+      "id": "a687c2e5ab320ab7",
+      "title": "Artes no Canal | Junho",
+      "start_date": "2027-06-12",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/artes-no-canal-junho/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/artes1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.490894"
+    },
+    {
+      "id": "7947fd3f0cf9f915",
+      "title": "Artes no Canal | Edição de Verão junho",
+      "start_date": "2027-06-19",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/artes-no-canal-junho-2/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/artes1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.491657"
+    },
+    {
+      "id": "641e9480ab2af89b",
+      "title": "Feira das Velharias | Junho",
+      "start_date": "2027-06-27",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-das-velharias-junho/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/HFD_0840_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.492441"
+    },
+    {
+      "id": "de2f8ee69ce5451d",
+      "title": "Feira dos 28 | Junho",
+      "start_date": "2027-06-28",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-dos-28-junho/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/Feira_28_8.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.493163"
+    },
+    {
+      "id": "3c991a0fe8af40d3",
+      "title": "Insetos à Lupa | Oficinas com Vida",
+      "start_date": "2027-09-16",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/agentes-da-natureza-insetos-a-lupa/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/01/insetos.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.252160"
+    },
+    {
+      "id": "2b0bc1a2b018915c",
+      "title": "\"A beleza pode curar-nos?\" | “O ato de habitar”",
+      "start_date": "2027-09-23",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/a-beleza-pode-curar-nos-o-ato-de-habitar/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/Lactedhabiter-alexandreHumbert-still17_cinema_2026.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Cinema"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.254093"
+    },
+    {
+      "id": "7f370d6347f71886",
+      "title": "Outono feito de barro | Sábados em Família",
+      "start_date": "2027-09-26",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/outono-feito-de-barro-sabados-em-familia/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/26_set_barro-outono_sabado_familia.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.255086"
+    },
+    {
+      "id": "2ff78040b97b9c5c",
+      "title": "Exposição Canina e Felina Internacional de Aveiro",
+      "start_date": "2027-09-26",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/exposicao-canina-e-felinainternacional-de-aveiro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/caninca.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.255982"
+    },
+    {
+      "id": "8d8f126c1e7dedd7",
+      "title": "\"A beleza pode curar-nos?\" | “O ato de habitar”",
+      "start_date": "2027-09-27",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/a-beleza-pode-curar-nos-o-ato-de-habitar-2/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/Lactedhabiter-alexandreHumbert-still17_cinema_2026.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Cinema"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.256947"
+    },
+    {
+      "id": "c2e9fa03740954d3",
+      "title": "Reviver, resistir, reinventar",
+      "start_date": "2027-09-27",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/reviver-resistir-reinventar/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/Fachada_Museu_Cidade_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.258072"
+    },
+    {
+      "id": "a9b08046923e5898",
+      "title": "Aula de Fitness Sénior | Janete Cawela | Prescrições Culturais",
+      "start_date": "2027-09-28",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/aula-de-fitness-senior-janete-cawela-prescricoes-culturais/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/08/JANETE_CAWELA_1.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.259220"
+    },
+    {
+      "id": "3df8590be90a318b",
+      "title": "Baile Tradicional Galego",
+      "start_date": "2027-10-15",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/baile-tradicional-galego/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/baile-tradicional-galego-oficina-do-terreiro-ao-mundo.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.260548"
+    },
+    {
+      "id": "7f23a492b91a4ffd",
+      "title": "\"Astutas: Uma exposição imersiva sobre as salinas do século XXI”",
+      "start_date": "2027-10-17",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/astutas-uma-exposicao-imersiva-sobre-as-salinas-do-seculo-xxi/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/08/Attila_Fekete_1.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.261442"
+    },
+    {
+      "id": "33f730b46189c602",
+      "title": "A Safra do Sal – Tecnologia Secular",
+      "start_date": "2027-10-17",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/a-safra-do-sal-tecnologia-secular/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/10/Dia_Patrimonio_Imaterial_26_1-scaled.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.262531"
+    },
+    {
+      "id": "995755805ac3c8ba",
+      "title": "Caminhada Dia Europeu Contra o Tráfico de Seres Humanos | CANCELADA",
+      "start_date": "2027-10-18",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/caminhada-dia-europeu-contra-o-trafico-de-seres-humanos/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/10/TRAF_SERES_HUMANOS_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.263460"
+    },
+    {
+      "id": "1462a484ac0e2540",
+      "title": "A Natureza no Papel | Oficinas com Vida",
+      "start_date": "2027-10-23",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/a-natureza-no-papel-oficinas-com-vida/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/08/natureza-no-papel-1-scaled.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.264380"
+    },
+    {
+      "id": "81f9eb54ffde67ed",
+      "title": "Sessão de contos e música para bebés por Tó Zé Novais e Sofia Morais",
+      "start_date": "2027-11-14",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/sessao-de-contos-e-musica-para-bebes-por-to-ze-novais-e-sofia-morais/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/To_Ze_Novais_1.jpeg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Infantil"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.266266"
+    },
+    {
+      "id": "fe38692c08a22e21",
+      "title": "Bastien e Bastienne de W. A. Mozart",
+      "start_date": "2027-11-14",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/bastien-e-bastienne-de-w-a-mozart/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/09/Bastien_e_Bastienne.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Musica"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.265431"
+    },
+    {
+      "id": "d48cd7e32a7b2da2",
+      "title": "Exposição \"Raízes de Mulher – Sementes de Futuro\"",
+      "start_date": "2027-11-17",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/exposicao-raizes-de-mulher-sementes-de-futuro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/10/raizes_de_mulher_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.267217"
+    },
+    {
+      "id": "45ef8faf1a808a67",
+      "title": "Boas Festas em Aveiro",
+      "start_date": "2027-12-01",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/boas-festas-em-aveiro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/BoasFestas26_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.268112"
+    },
+    {
+      "id": "4932f917a89b0ae1",
+      "title": "Conhecer e Moldar: Cogumelos em Barro",
+      "start_date": "2027-12-05",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/conhecer-e-moldar-cogumelos-em-barro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/10/Cogumelo_de_barro_2.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.269139"
+    },
+    {
+      "id": "1289a54f23c097ac",
+      "title": "8.º Encontro de Literatura, Ilustração e Edição para a Infância, do Município de Aveiro",
+      "start_date": "2027-12-05",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/8-o-encontro-de-literatura-ilustracao-e-edicao-para-a-infancia-do-municipio-de-aveiro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/11/Encontro_Internacional_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Literatura"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.269975"
+    },
+    {
+      "id": "6c5dbbc49a39e7b1",
+      "title": "Exposição \"50 anos, 50 Capas de Revistas Científicas\"",
+      "start_date": "2027-12-16",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/exposicao-50-anos-50-capas-de-revistas-cientificas/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/50anos_50_capas.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.274562"
+    },
+    {
+      "id": "172466a7f70d12f6",
+      "title": "Exposição \"Conservação dos ecossistemas marinhos em Santo Antão (Cabo Verde)\"",
+      "start_date": "2027-12-16",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/exposicao-conservacao-dos-ecossistemas-marinhos-em-santo-antao-cabo-verde/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/Peixes_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.270849"
+    },
+    {
+      "id": "242cfd9c907adc3e",
+      "title": "Exposição \"Da Atmosfera ao Mar Profundo — Ciência a Cuidar do Futuro»",
+      "start_date": "2027-12-16",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/exposicao-da-atmosfera-ao-mar-profundo-ciencia-a-cuidar-do-futuro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/25-anos-CESAM_2.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.273552"
+    },
+    {
+      "id": "b0b918e8fd141727",
+      "title": "Exposição «Biodiversidade – Olhares que falam»",
+      "start_date": "2027-12-16",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/exposicao-biodiversidade-olhares-que-falam/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/ExpMSacramento_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.272520"
+    },
+    {
+      "id": "6a667895ae1a211a",
+      "title": "Exposição \"Infinito Duplamente Simétrico\"",
+      "start_date": "2027-12-16",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/exposicao-infinito-duplamente-simetrico/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/painel_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Exposicoes"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.271702"
+    },
+    {
+      "id": "6b290bdbc656746c",
+      "title": "Close Up | Prescrições Culturais na ULSRA",
+      "start_date": "2027-12-18",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/one-man-show-pack-espadas-prescricoes-culturais-na-ulsra/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/10/Gustavo_Sereno_CLOSE_UP_1.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.275713"
+    },
+    {
+      "id": "7ac7ba019b4428c9",
+      "title": "Concerto pela Banda Sinfónica do CMACG",
+      "start_date": "2027-12-21",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/concerto-pela-banda-sinfonica-do-cmacg/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/10/CMACG_orquestra_coros_corrigida_1.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.276591"
+    },
+    {
+      "id": "eb4f8474c4c21f61",
+      "title": "The Loneliest Man in Town | Os Filmes das Nossas Terças",
+      "start_date": "2027-12-22",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/the-loneliest-man-in-town/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/12/Filmes_Tercas_Dez.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Cinema"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.277790"
+    },
+    {
+      "id": "abd14eb8523d42a6",
+      "title": "Enfeites Naturalícios | Oficinas com Vida",
+      "start_date": "2027-12-23",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/enfeites-naturalicios-oficinas-com-vida/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/11/enfeites_naturalicios.png",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.278759"
+    },
+    {
+      "id": "80382f99214e106b",
+      "title": "Feira das Velharias | Dezembro",
+      "start_date": "2027-12-27",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-das-velharias-dezembro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/12/Feira_das_Velharias.jpg.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.279799"
+    },
+    {
+      "id": "e1ae8eb0c41bd3ca",
+      "title": "Feira dos 28 | Dezembro",
+      "start_date": "2027-12-28",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/feira-dos-28-dezembro/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2025/11/feira_28_regueifa.jpg",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Feiras"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.280790"
+    },
+    {
+      "id": "789731c9776cb7bc",
+      "title": "Sons da Ria: melodias de Dezembro | Oficinas com Vida",
+      "start_date": "2027-12-30",
+      "end_date": null,
+      "location": "Aveiro",
+      "url": "https://aveiroon.cm-aveiro.pt/eventos/sons-da-ria-melodias-de-fevereiro-oficinas-com-vida/",
+      "image_url": "https://aveiroon.cm-aveiro.pt/wp-content/uploads/2026/01/sons_da_ria_1.png.webp",
+      "source": "AveiroOn",
+      "tags": [
+        "AveiroOn",
+        "Eventos"
+      ],
+      "scraped_at": "2027-01-01T16:31:28.281782"
     }
   ]
 }
